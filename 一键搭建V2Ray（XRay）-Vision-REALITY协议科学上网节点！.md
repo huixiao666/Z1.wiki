@@ -16,21 +16,26 @@ MobaXterm:[MobaXterm官网](https://mobaxterm.mobatek.net/)
 
 使用XRay一键脚本安装V2Ray+Reality协议
 1、必要更新操作(Debian/Ubuntu)
-apt update -y && apt install -y curl wget
+
+`apt update -y && apt install -y curl wget`
+
 **注意：**如果是centos系统，则分别运行yum update -y和yum install -y curl socat wget
 
 部署V2Ray（VLESS-XTLS-uTLS-REALITY）节点(233Boy一键脚本)
 系统支持：Ubuntu，Debian，CentOS，推荐使用 Ubuntu，谨慎使用 CentOS，脚本可能无法正常运行！
 执行如下命令：
 
-bash <(wget -qO- -o- https://github.com/233boy/Xray/raw/main/install.sh) -v v1.8.3
+`bash <(wget -qO- -o- https://github.com/233boy/Xray/raw/main/install.sh) -v v1.8.3`
+
 可选操作：部分VPS服务器需要开放端口（搬瓦工已默认开放所有端口）
 一些服务器的端口需要手动开放，像Vultr，需要安装防火墙（CentOS运行yum install firewalld安装）
 
-apt-get install firewalld
+`apt-get install firewalld`
+
 然后复制以下命令，按需开放端口，将其中的22数字改成你需要开放的端口，运行命令即可生效
 
-firewall-cmd --zone=public --add-port=22/tcp --permanent && firewall-cmd --reload
+`firewall-cmd --zone=public --add-port=22/tcp --permanent && firewall-cmd --reload`
+
 管理面板
 安装完成后，输入 xray 就能看到管理面板，如下图片所示 image
 ![](https://files.catbox.moe/s3ffmj.png)
@@ -39,14 +44,18 @@ firewall-cmd --zone=public --add-port=22/tcp --permanent && firewall-cmd --reloa
 BBR加速
 四合一 BBR Plus / 原版BBR / 魔改BBR一键脚本（Centos 7, Debian 8/9, Ubuntu 16/18 测试通过）
 
-wget -N --no-check-certificate "https://raw.githubusercontent.com/chiakge/Linux-NetSpeed/master/tcp.sh" && chmod +x tcp.sh && ./tcp.sh
+`wget -N --no-check-certificate "https://raw.githubusercontent.com/chiakge/Linux-NetSpeed/master/tcp.sh" && chmod +x tcp.sh && ./tcp.sh`
+
 客户端下载（请安装或更新为最新版）
+
 V2Ray-windows客户端：[v2rayN下载](https://github.com/2dust/v2rayN/releases)
 安卓：[V2RayNG](https://github.com/2dust/v2rayNG)
 苹果MAC OS：[V2RayXS下载](https://github.com/tzmax/V2RayXS/releases)
+
 IOS：App Store中，登录非国区账号，安装Shadowrocket小火箭（推荐，协议支持全面、便宜）
 
 不管是iPad平板还是iPhone手机，比较推荐的科学上网软件必定是：Shadowrocket，但是需要注册一个非国区或美区账号才能进行购买，目前是2.99美刀约20块人民币，注册美区账号和充值购买也非常简单，请参考以下两篇文章。
+
 如何注册美区Apple ID:https://zhuanlan.zhihu.com/p/635054054
 美区账号如何充值：https://zhuanlan.zhihu.com/p/636121931
 
