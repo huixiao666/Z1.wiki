@@ -18,6 +18,7 @@ MobaXterm:[MobaXterm官网](https://mobaxterm.mobatek.net/)
 1、必要更新操作(Debian/Ubuntu)
 
 `apt update -y && apt install -y curl wget`
+<div class="snippet-clipboard-content notranslate position-relative overflow-auto" data-snippet-clipboard-copy-content="apt update -y && apt install -y curl wget"><pre class="notranslate"><code>apt update -y && apt install -y curl wget</code></pre></div>
 
 **注意：**如果是centos系统，则分别运行yum update -y和yum install -y curl socat wget
 
