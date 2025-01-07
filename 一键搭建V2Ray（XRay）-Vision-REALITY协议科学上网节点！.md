@@ -17,7 +17,6 @@ MobaXterm:[MobaXterm官网](https://mobaxterm.mobatek.net/)
 使用XRay一键脚本安装V2Ray+Reality协议
 1、必要更新操作(Debian/Ubuntu)
 
-`apt update -y && apt install -y curl wget`
 <div class="snippet-clipboard-content notranslate position-relative overflow-auto" data-snippet-clipboard-copy-content="apt update -y && apt install -y curl wget"><pre class="notranslate"><code>apt update -y && apt install -y curl wget</code></pre></div>
 
 **注意：**如果是centos系统，则分别运行yum update -y和yum install -y curl socat wget
@@ -26,7 +25,7 @@ MobaXterm:[MobaXterm官网](https://mobaxterm.mobatek.net/)
 系统支持：Ubuntu，Debian，CentOS，推荐使用 Ubuntu，谨慎使用 CentOS，脚本可能无法正常运行！
 执行如下命令：
 
-`bash <(wget -qO- -o- https://github.com/233boy/Xray/raw/main/install.sh) -v v1.8.3`
+<div class="snippet-clipboard-content notranslate position-relative overflow-auto" data-snippet-clipboard-copy-content="bash <(wget -qO- -o- https://github.com/233boy/Xray/raw/main/install.sh) -v v1.8.3"><pre class="notranslate"><code>bash <(wget -qO- -o- https://github.com/233boy/Xray/raw/main/install.sh) -v v1.8.3</code></pre></div>
 
 可选操作：部分VPS服务器需要开放端口（搬瓦工已默认开放所有端口）
 一些服务器的端口需要手动开放，像Vultr，需要安装防火墙（CentOS运行yum install firewalld安装）
@@ -35,7 +34,7 @@ MobaXterm:[MobaXterm官网](https://mobaxterm.mobatek.net/)
 
 然后复制以下命令，按需开放端口，将其中的22数字改成你需要开放的端口，运行命令即可生效
 
-`firewall-cmd --zone=public --add-port=22/tcp --permanent && firewall-cmd --reload`
+<div class="snippet-clipboard-content notranslate position-relative overflow-auto" data-snippet-clipboard-copy-content="firewall-cmd --zone=public --add-port=22/tcp --permanent && firewall-cmd --reload"><pre class="notranslate"><code>firewall-cmd --zone=public --add-port=22/tcp --permanent && firewall-cmd --reload</code></pre></div>
 
 管理面板
 安装完成后，输入 xray 就能看到管理面板，如下图片所示 image
@@ -45,7 +44,7 @@ MobaXterm:[MobaXterm官网](https://mobaxterm.mobatek.net/)
 BBR加速
 四合一 BBR Plus / 原版BBR / 魔改BBR一键脚本（Centos 7, Debian 8/9, Ubuntu 16/18 测试通过）
 
-`wget -N --no-check-certificate "https://raw.githubusercontent.com/chiakge/Linux-NetSpeed/master/tcp.sh" && chmod +x tcp.sh && ./tcp.sh`
+<div class="snippet-clipboard-content notranslate position-relative overflow-auto" data-snippet-clipboard-copy-content="wget -N --no-check-certificate "https://raw.githubusercontent.com/chiakge/Linux-NetSpeed/master/tcp.sh" && chmod +x tcp.sh && ./tcp.sh"><pre class="notranslate"><code>wget -N --no-check-certificate "https://raw.githubusercontent.com/chiakge/Linux-NetSpeed/master/tcp.sh" && chmod +x tcp.sh && ./tcp.sh</code></pre></div>
 
 客户端下载（请安装或更新为最新版）
 
